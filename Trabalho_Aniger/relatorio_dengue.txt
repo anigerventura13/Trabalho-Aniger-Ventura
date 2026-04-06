@@ -1,0 +1,168 @@
+==========================================================================================
+RELATÓRIO DE ANÁLISE DO DATASET
+==========================================================================================
+
+1. NOME DO DATASET E DESCRIÇÃO BREVE
+--------------------------------------------------
+Nome do Dataset: Dengue Dataset - Casos Confirmados
+
+Descrição do Tema:
+Este dataset contém registros históricos de casos confirmados de dengue
+ao longo do tempo. A dengue é uma doença viral transmitida pelo mosquito
+Aedes aegypti, sendo um grave problema de saúde pública no Brasil e em
+diversos países tropicais. Os dados permitem analisar a evolução dos casos,
+identificar períodos de surto e avaliar a eficácia de campanhas de prevenção.
+
+JUSTIFICATIVA DA ESCOLHA DO TEMA (TRABALHO INDIVIDUAL):
+--------------------------------------------------
+Escolhi este dataset de dengue para meu projeto individual pelos seguintes motivos:
+
+1. RELEVÂNCIA SOCIAL E PESSOAL:
+   - A dengue é uma doença que já afetou pessoas próximas a mim e minha comunidade.
+   - Entender os padrões da doença pode ajudar na conscientização e prevenção.
+   - Como cidadã, considero importante analisar dados de saúde pública.
+
+2. INTERESSE ACADÊMICO E PROFISSIONAL:
+   - Tenho interesse em seguir carreira na área de análise de dados em saúde.
+   - Trabalhar com dados epidemiológicos reais é uma experiência valiosa.
+   - Este projeto me permite praticar conceitos de ciência de dados com um tema significativo.
+
+3. ADEQUAÇÃO TÉCNICA AOS REQUISITOS DO PROJETO:
+   - O dataset possui mais de 50 registros (atendendo ao requisito mínimo).
+   - Contém pelo menos 5 colunas, sendo 2 colunas numéricas (casos e datas convertidas).
+   - Permite aplicar todos os filtros e cálculos estatísticos solicitados.
+
+4. DISPONIBILIDADE E QUALIDADE DOS DADOS:
+   - O dataset está em formato CSV, fácil de ler com Python.
+   - Os dados são reais, vindos de fontes confiáveis de vigilância epidemiológica.
+   - Apresenta desafios reais como valores ausentes e necessidade de conversão de tipos.
+
+5. APRENDIZADO PRÁTICO:
+   - Pude praticar leitura de CSV, tratamento de dados inconsistentes,
+   - cálculo de estatísticas descritivas, aplicação de filtros,
+   - e geração automática de relatórios - habilidades essenciais para um cientista de dados.
+
+2. QUANTIDADE TOTAL DE REGISTROS E COLUNAS
+--------------------------------------------------
+Quantidade total de registros (linhas): 204
+Quantidade total de colunas: 8
+Nomes das colunas originais: data, casos-confirmados, chuva, temperatura-media, temperatura-mininima, temperatura-maxima, casos-confirmados_num, ano
+
+3. ESTATÍSTICAS CALCULADAS (PARTE 2)
+--------------------------------------------------
+A) CASOS CONFIRMADOS DE DENGUE:
+   • Valor mínimo (menor número de casos registrado): 0
+   • Valor máximo (maior número de casos registrado): 20428
+   • Média aritmética (casos médios por período): 357.54
+   • Mediana (valor central dos dados): 17.50
+   • Desvio padrão (variabilidade dos dados): 1741.81
+   • Registros válidos (dados íntegros): 204 de 204
+   • Porcentagem de dados válidos: 100.0%
+
+B) DATAS (convertidas para formato numérico):
+   • Menor data (formato numérico): 19980101
+   • Maior data (formato numérico): 20141201
+   • Média aritmética das datas: 20060651.00
+   • Registros válidos: 204 de 204
+
+4. RESULTADOS DOS FILTROS APLICADOS (PARTE 3)
+--------------------------------------------------
+
+FILTRO 1: Registros com casos confirmados ACIMA DE 100
+   Condição: casos-confirmados > 100
+   • Quantidade de registros encontrados: 47
+   • Percentual do total de registros: 23.0%
+   • Registros encontrados (primeiros 10):
+     1. Data: 1998-01-01 | Casos confirmados: 237
+     2. Data: 1998-02-01 | Casos confirmados: 331
+     3. Data: 1998-03-01 | Casos confirmados: 562
+     4. Data: 1998-04-01 | Casos confirmados: 187
+     5. Data: 2001-03-01 | Casos confirmados: 160
+     6. Data: 2001-04-01 | Casos confirmados: 223
+     7. Data: 2001-05-01 | Casos confirmados: 136
+     8. Data: 2002-01-01 | Casos confirmados: 224
+     9. Data: 2002-02-01 | Casos confirmados: 364
+     10. Data: 2002-03-01 | Casos confirmados: 348
+
+FILTRO 2: Registros com casos confirmados ENTRE 50 E 200
+   Condição: 50 <= casos-confirmados <= 200
+   • Quantidade de registros encontrados: 30
+   • Percentual do total de registros: 14.7%
+   • Registros encontrados (primeiros 10):
+     1. Data: 1998-04-01 | Casos confirmados: 187
+     2. Data: 2001-03-01 | Casos confirmados: 160
+     3. Data: 2001-05-01 | Casos confirmados: 136
+     4. Data: 2001-12-01 | Casos confirmados: 86
+     5. Data: 2002-05-01 | Casos confirmados: 156
+     6. Data: 2002-06-01 | Casos confirmados: 50
+     7. Data: 2003-01-01 | Casos confirmados: 90
+     8. Data: 2003-02-01 | Casos confirmados: 91
+     9. Data: 2003-03-01 | Casos confirmados: 125
+     10. Data: 2003-04-01 | Casos confirmados: 76
+
+FILTRO 3: FILTRO INTERATIVO (BÔNUS +0,2 pontos)
+   Condição: casos-confirmados >= 200 (valor digitado pelo usuário)
+   • Quantidade de registros encontrados: 35
+   • Percentual do total de registros: 17.2%
+   • Registros encontrados (primeiros 10):
+     1. Data: 1998-01-01 | Casos confirmados: 237
+     2. Data: 1998-02-01 | Casos confirmados: 331
+     3. Data: 1998-03-01 | Casos confirmados: 562
+     4. Data: 2001-04-01 | Casos confirmados: 223
+     5. Data: 2002-01-01 | Casos confirmados: 224
+     6. Data: 2002-02-01 | Casos confirmados: 364
+     7. Data: 2002-03-01 | Casos confirmados: 348
+     8. Data: 2002-04-01 | Casos confirmados: 266
+     9. Data: 2006-04-01 | Casos confirmados: 292
+     10. Data: 2007-02-01 | Casos confirmados: 922
+
+5. CONCLUSÃO E OBSERVAÇÕES (TRABALHO INDIVIDUAL)
+--------------------------------------------------
+Com base na análise dos dados de dengue, destaco as seguintes observações e descobertas:
+
+OBSERVAÇÃO 1 - VARIAÇÃO SIGNIFICATIVA DOS CASOS:
+   • Os casos confirmados de dengue variaram de 0 a 20428 casos.
+   • A média de casos foi de 357.54 por período analisado.
+   • Esta grande variação indica a existência de surtos sazonais ou epidemiológicos,
+     onde em alguns períodos os casos disparam e em outros há controle da doença.
+
+OBSERVAÇÃO 2 - PRESENÇA DE VALORES EXTREMOS:
+   • Identifiquei 14 registros com casos muito acima da média
+     (mais que o dobro da média), representando possíveis períodos de epidemia.
+   • Encontrei 14 registros com zero casos confirmados, que podem indicar
+     períodos de controle efetivo ou possíveis subnotificações.
+
+OBSERVAÇÃO 3 - UTILIDADE PRÁTICA DOS FILTROS:
+   • O filtro de casos > 100 identificou 47 períodos de maior preocupação.
+   • O filtro de casos entre 50 e 200 identificou 30 períodos intermediários.
+   • Estes filtros são úteis para gestores de saúde priorizarem ações de combate,
+     alocarem recursos e planejarem campanhas de prevenção.
+
+OBSERVAÇÃO 4 - APRENDIZADOS COMO CIENTISTA DE DADOS (TRABALHO SOLO):
+   • Aprendi a importância de tratar dados inconsistentes e valores ausentes.
+   • Pratiquei conversão de tipos de dados (string para float).
+   • Desenvolvi habilidades de filtragem e análise estatística com Python.
+   • Compreendi como gerar relatórios automáticos a partir de dados brutos.
+   • Percebi que dados reais sempre trazem desafios que não existem em dados artificiais.
+
+SUGESTÕES PARA ANÁLISES FUTURAS:
+   • Correlacionar os casos de dengue com fatores climáticos (temperatura, chuvas).
+   • Analisar a sazonalidade ao longo dos meses e estações do ano.
+   • Identificar regiões geográficas com maior incidência (se houver dados de localização).
+   • Comparar os dados com campanhas de vacinação e prevenção realizadas.
+   • Criar visualizações gráficas para melhor entendimento dos padrões.
+
+DIFICULDADES ENCONTRADAS E SOLUÇÕES:
+   • Dificuldade: Valores vazios ou mal formatados no CSV.
+   • Solução: Implementei verificações com try/except e tratamento de None.
+   • Dificuldade: Datas em formato misto (com / e -).
+   • Solução: Criei lógica para detectar o formato e extrair o ano.
+   • Dificuldade: Números com vírgula como separador decimal.
+   • Solução: Usei .replace(',', '.') antes de converter para float.
+
+==========================================================================================
+Relatório gerado automaticamente em: 06/04/2026 às 14:04:52
+Dataset analisado: dengue-dataset.csv
+Total de registros processados: 204
+Relatório produzido em conformidade com os requisitos da Parte 4 do projeto.
+==========================================================================================
